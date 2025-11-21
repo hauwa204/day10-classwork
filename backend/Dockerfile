@@ -8,7 +8,7 @@ COPY pom.xml .
 
 COPY src ./src
 
-RUN nvn clean package -DskipTests
+RUN mvn clean package -DskipTests
 
 # stage 2: run the build with eclipse
 
